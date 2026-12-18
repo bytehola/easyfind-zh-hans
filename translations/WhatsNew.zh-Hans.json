@@ -1,0 +1,57 @@
+[
+  {
+    "symbolName": "sidebar.leading",
+    "title": "全新的三栏窗口",
+    "description": "搜索位置、搜索结果和信息检查器共用一个窗口。"
+  },
+  {
+    "symbolName": "folder.badge.plus",
+    "title": "由您选择位置",
+    "description": "建立自己的文件夹和卷目录，EasyFind 会在多次启动之间保留访问权限。"
+  },
+  {
+    "symbolName": "square.grid.2x2",
+    "title": "四种结果视图",
+    "description": "以图标、列表、文件夹树或带大型快速查看预览的画廊查看结果。"
+  },
+  {
+    "symbolName": "calendar.badge.clock",
+    "title": "日期与大小条件",
+    "description": "按文件修改时间或大小缩小搜索范围，也可以只按这些条件搜索。"
+  },
+  {
+    "symbolName": "line.3.horizontal.decrease.circle",
+    "title": "筛选、分组与导出",
+    "description": "输入时缩小结果范围，按种类分组，并导出为 CSV 或路径列表。"
+  },
+  {
+    "symbolName": "text.magnifyingglass",
+    "title": "查看文件匹配原因",
+    "description": "执行内容搜索后，检查器会显示匹配行，并高亮您的搜索词。"
+  },
+  {
+    "symbolName": "bookmark",
+    "title": "已存储的搜索可同步",
+    "description": "以名称保存位置、选项和搜索词，使用 ⌥⌘1 至 ⌥⌘0 调出，并通过 iCloud 同步。"
+  },
+  {
+    "symbolName": "bolt",
+    "title": "SSD 上最高提速 3 倍",
+    "description": "在固态硬盘上，EasyFind 可同时搜索多个文件夹并读取多个文件。"
+  },
+  {
+    "symbolName": "wand.and.stars",
+    "title": "自动化与语音",
+    "description": "AppleScript、快捷指令、Siri 和 easyfind:// URL Scheme 都可运行搜索并处理结果。"
+  },
+  {
+    "symbolName": "menubar.rectangle",
+    "title": "从任意应用快速搜索",
+    "description": "将 EasyFind 保留在菜单栏中，并使用自选快捷键从任意应用开始搜索。"
+  },
+  {
+    "symbolName": "keyboard",
+    "title": "无需鼠标即可搜索",
+    "description": "从搜索栏按 Tab 进入结果列表，然后像 Spotlight 一样按回车键打开结果。"
+  }
+]

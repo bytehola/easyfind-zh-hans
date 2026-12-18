@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+
+<head>
+
+<meta charset="utf-8"/>
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<title>自动化</title>
+
+<meta content="自动化" name="AppleTitle"/>
+
+<link href="../../Shared/sty/help.css" rel="stylesheet"/>
+
+</head>
+
+<body>
+
+<h1 id="automation">自动化</h1>
+
+<p>EasyFind 旨在通过脚本和其他应用程序进行驱动。</p>
+
+<a name="applescript"></a><h3 id="applescript">AppleScript</h3>
+
+<p>有一个完整的脚本字典；在以下位置打开它： <em>脚本编辑器 ▸ 文件 ▸ 打开字典……</em>  <code>application</code> 有 <code>search windows</code> 和 <code>saved sets</code> 元素和 <code>menu bar mode</code> 属性。A <code>search window</code> 提供 <code>name</code>, <code>search text</code>, <code>result count</code>，只读 <code>searching</code> 旗帜，以及 <code>results</code> 元素，并响应 <code>close</code>A <code>result</code> 显示名称、POSIX 路径、大小、类型、日期、备注和标签，并响应 <code>open</code>, <code>reveal</code>, <code>move to trash</code> 和 <code>rename</code>.</p>
+
+<p>  <code>search</code> 命令会运行搜索并等待其完成，因此结果会在命令返回时立即就绪：</p>
+
+<pre><code class="language-applescript">tell application "EasyFind"
+    -- Search file contents and read the hits (the call blocks until the search completes)
+    set theSearch to search "report" in (POSIX file "/Users/me/Documents") ¬
+        searching contents operator boolean and wildcards matching files only
+    repeat with r in (results of theSearch)
+        log (name of r) &amp; tab &amp; (path of r)
+    end repeat
+
+    -- Filter by date and/or size; leave the term empty to search by attributes alone
+    set recent to search "" in (POSIX file "/Users/me/Downloads") ¬
+        modified after ((current date) - 7 * days) larger than 1000000
+
+    -- Reveal the first hit, then recall a saved search
+    if (count of results of theSearch) &gt; 0 then reveal result 1 of theSearch
+    recall saved set "Invoices"
+end tell
+</code></pre>
+
+<p>  <code>search</code> 命令接受可选的 <code>searching</code> （名称、内容、Finder 标签、注释）， <code>operator</code>, <code>matching</code> （仅文件、仅文件夹或文件和文件夹），该选项将切换 <code>case sensitive</code>, <code>ignoring diacritics</code>, <code>including invisibles</code>, <code>searching package contents</code> 和 <code>including all file types</code>，以及日期和大小筛选条件： <code>larger than</code> / <code>smaller than</code> 以字节为单位，且 <code>modified after</code> / <code>modified before</code> / <code>created after</code> / <code>created before</code> 作为日期。设置日期或大小筛选条件后，您可以传递一个空术语，仅按属性进行搜索。EasyFind 比较单个日期字段，因此如果您传递多个日期，则以最后一个日期为准；大小是独立的。 <code>recall</code> 命令打开已存储搜索并接受可选的 <code>searching for</code> 覆盖集合本身的术语，这对于仅存储位置和选项的集合非常有用。已存储搜索是读写元素，因此 <code>delete saved set "Invoices"</code> 移除一个：</p>
+
+<pre><code class="language-applescript">tell application "EasyFind"
+    recall saved set "My Folders" searching for "report"
+end tell
+</code></pre>
+
+<p>该字典中充满了每个类和命令的 AppleScript 和 JavaScript (JXA)示例，均可复制粘贴。</p>
+
+<a id="shortcutssiri"></a>
+
+<a name="shortcuts--siri"></a><h3 id="shortcuts--siri">快捷指令和 Siri</h3>
+
+<p>使用一流的“快捷指令”操作，您无需编写代码即可实现 EasyFind 自动化，Siri 则通过语音执行搜索和保存的集合（请参阅本节末尾）：</p>
+
+<ul>
+
+<li><em>搜索文件</em> 执行搜索并返回匹配的文件。它接受一个或多个文件夹作为输入， <em>在文件夹中</em>，从磁盘中选取，和/或从侧边栏中命名的位置选取，位于 <em>已保存的位置</em>，您可以在其中按名称选择“下载”，这是语音请求可以做到的，但文件选择器做不到。将两者都留空，即可搜索侧边栏中启用的位置。该操作会显示完整的选项集： <em>搜索</em>, <em>匹配方式</em> 运算符 <em>返回</em> （文件或文件夹）， <em>区分大小写</em>, <em>忽略变音符号</em>, <em>包括不可见项目</em>, <em>搜索软件包内容</em>, <em>搜索文件类型</em>,这 <em>修改/创建于……之后/之前</em> 日期筛选条件（仅适用一个，最后一个设置的筛选条件优先）和 <em>大于/小于</em> 尺寸筛选条件。 <em>搜索后</em> 选项也可以在同一步骤中对命中结果执行操作，方法是 <em>第一个结果</em>, <em>在 Finder 中显示第一个结果</em>，或 <em>在“Finder”中显示所有结果</em>，因此“找到它并打开它”是一个动作，而不是 <em>获得第一件物品 → 打开</em> 链。该操作会等待搜索完全结束（无论遍历需要多长时间），并在没有可搜索内容时报告错误，而不是静默地返回“无结果”。</li>
+
+<li><em>运行已存储搜索</em> 运行您保存的搜索之一，并像这样返回匹配的文件 <em>搜索文件</em>，带可选的 <em>搜索:  </em> 覆盖集合自身术语以及相同术语的术语 <em>搜索后</em> 选项。一个本身没有任何内容可运行的集合，没有术语，也没有日期或大小筛选条件，将被还原为一个可供输入的窗口，就像从“搜索”菜单中调出一样。</li>
+
+<li><em>获取已保存的套餐</em> 将每个已存储的搜索交给 <em>对每个都重复</em> 回路</li>
+
+<li><em>在 Finder 中显示结果</em> 和 <em>“Open Buy”结果</em> 对您传递的所有结果采取行动，以便您可以将 <em>搜索文件</em> 直接进去。</li>
+
+</ul>
+
+<p>每个返回的搜索结果都具有与 AppleScript 相同的属性 <code>result</code> 类公开（名称、路径、类型、大小、修改和创建日期、标签以及 Finder 注释），以便后续操作可以读取、筛选和排序它们。结果也会转换为文件，因此 <em>搜索文件</em> 和 <em>运行已存储搜索</em> 可以为任何需要文件的操作提供输入，例如 <em>快速查看</em>、复制文件或第三方操作。</p>
+
+<p>EasyFind 采用系统应用内搜索操作，因此您可以说出以下内容： <em>“在 EasyFind 中搜索去年的发票”</em> Siri 就会打开 EasyFind，并在屏幕上执行搜索。由于已存储的搜索可以命名， <em>“使用 EasyFind 运行发票集”</em> 也可以。对于开放式的语音搜索词，请使用这些语音和 Siri 路径，因为固定短语可以为已存储搜索合命名，但不能承载任意输入的词。您的已保存集合和已保存位置按名称编制索引，因此它们也会出现在 Spotlight 中。语音搜索仅适用于 Siri，不会出现在“快捷指令”操作中；在快捷指令中， <em>搜索文件</em> 对上述每个选项都执行相同的操作。</p>
+
+<a id="urlscheme"></a>
+
+<a name="url-scheme"></a><h3 id="url-scheme">添加网址方案</h3>
+
+<p>其他应用和链接可以通过以下方式驱动 EasyFind <code>easyfind://</code>:</p>
+
+<pre><code>easyfind://search?q=&lt;term&gt;&amp;path=&lt;folder&gt;
+easyfind://set?name=&lt;saved-search-name&gt;
+</code></pre>
+
+<p>经典款 <code>GetURL</code> Apple 活动也会处理，所以 <code>open location "easyfind://…"</code> 根据脚本工作。</p>
+
+<a name="services"></a><h3 id="services">服务业</h3>
+
+<p>在其他应用中选择文本或文件夹，然后使用 <em>服务业</em> 菜单： <em>使用 EasyFind 查找</em> 搜索所选文本，并且 <em>使用 EasyFind 搜索文件夹</em> 搜索所选文件夹。</p>
+
+<a id="scriptmenu"></a>
+
+<a name="script-menu"></a><h3 id="script-menu">脚本菜单</h3>
+
+<p>EasyFind 会安装一个即用型示例脚本， <em>搜索 Front Finder 文件夹</em>步进 <code>~/Library/Scripts/Applications/EasyFind/</code>，在每个新版本中都会更新，因此会显示在系统中 <em>脚本菜单</em>. 在以下位置启用： <em>脚本编辑器 ▸ 设置 ▸ 常规</em>.</p>
+
+<a id="keyboardshortcuts"></a>
+
+</body>
+
+</html>
+

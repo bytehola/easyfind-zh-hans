@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+
+<head>
+
+<meta charset="utf-8"/>
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<title>存储和卸载</title>
+
+<meta content="存储和卸载" name="AppleTitle"/>
+
+<link href="../../Shared/sty/help.css" rel="stylesheet"/>
+
+</head>
+
+<body>
+
+<a id="where-things-are-stored" name="where-things-are-stored"></a>
+
+<h1 id="storage">存储和卸载</h1>
+
+<ul>
+
+<li><em>偏好设置、已存储的搜索、最近的搜索：</em> macOS 用户标准默认设置，在 <code>org.grunenberg.EasyFind</code> 域名，与经典版 EasyFind 5 共享，因此您的设置将沿用。</li>
+
+<li><em>已授予的地点：</em> 与这些偏好一起被记住。</li>
+
+<li><em>应用支撑</em>  <code>~/Library/Application Support/EasyFind/</code>，与经典版应用共享。沙盒化 App Store 版本使用其容器的等效项。</li>
+
+<li><em>iCloud 中的已保存搜索：</em> 当您登录时，通过您的 iCloud 账户同步。</li>
+
+</ul>
+
+<p>没有单独的导入步骤。由于 EasyFind 共享经典默认域，您的旧选项会自动显示。</p>
+
+<a name="uninstalling"></a><h3 id="uninstalling">卸载中...</h3>
+
+<ol>
+
+<li>退出 EasyFind 并将其从您的 <em>应用范围</em> 文件夹移至“垃圾桶”。</li>
+
+<li>其设置和已存储的搜索位于 <code>org.grunenberg.EasyFind</code> 默认域名和 <code>~/Library/Application Support/EasyFind/</code>，两者均与经典版 EasyFind 5 共享。如果您仍在使用经典版应用，请保留它们；否则，请删除该文件夹并运行 <code>defaults delete org.grunenberg.EasyFind</code> 在终端中。</li>
+
+<li>如果您安装了示例脚本，请删除 <code>~/Library/Scripts/Applications/EasyFind/</code>.</li>
+
+<li>沙盒化 Mac App Store 版本则将上述所有内容都保存在其自身的容器中，因此删除该应用需要 <code>~/Library/Containers/org.grunenberg.EasyFind/</code> 将其卷成卷</li>
+
+</ol>
+
+<p>不会安装其他任何内容：不会有后台进程、系统扩展和登录项，除非您已启用 <em>登录时启动 EasyFind</em> 自己。您可以在“设置”中或在 <em>系统设置 ▸ 通用 ▸ 登录项</em>，然后才能删除应用。</p>
+
+</body>
+
+</html>
+

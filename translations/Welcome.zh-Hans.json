@@ -1,0 +1,135 @@
+{
+  "_comment": [
+    "The welcome assistant's deck — see DEVONbase/Classes/DTWelcomeAssistant/README.md.",
+    "Bump \"identifier\" to re-introduce the app after a major release.",
+    "Each slide's \"_screenshot\" names the picture to drop in beside this file and",
+    "put in \"image\" once it exists; until then the slide carries an SF Symbol."
+  ],
+  "identifier": "6",
+  "tint": "#E17800",
+  "size": {
+    "width": 780
+  },
+  "slides": [
+    {
+      "layout": "hero",
+      "image": "AppIcon",
+      "title": "欢迎使用 EasyFind",
+      "subtitle": "找到 Spotlight 找不到的内容。",
+      "body": "EasyFind 会自行遍历文件系统，而不是依赖索引，因此文件一出现就能被找到——无论位于哪块磁盘、哪个文件夹，都无需等待，也无需维护。",
+      "links": [
+        {
+          "title": "打开帮助",
+          "help": "welcome",
+          "symbolName": "book"
+        },
+        {
+          "title": "访问 EasyFind 网站",
+          "url": "https://www.devontechnologies.com/r/easyfind"
+        }
+      ]
+    },
+    {
+      "_screenshot": "welcome-locations — the three-pane window with the Locations sidebar showing",
+      "layout": "split",
+      "image": "symbol:sidebar.leading",
+      "title": "由您选择搜索位置",
+      "body": "在边栏中建立位置目录——拖入文件夹，或使用 + 按钮添加——然后勾选每次搜索要覆盖的位置。访问权限会保存为安全作用域书签，因此 EasyFind 下次启动时仍能访问这些位置。",
+      "features": [
+        {
+          "symbol": "externaldrive",
+          "title": "任意卷",
+          "description": "包括网络共享和外接磁盘，无论是否已建立索引。"
+        },
+        {
+          "symbol": "checklist",
+          "title": "每次搜索可单独勾选",
+          "description": "将搜索范围缩小到单个文件夹，或扩展到所有位置。"
+        }
+      ]
+    },
+    {
+      "_screenshot": "welcome-results — the results pane in Gallery view with a preview",
+      "layout": "split",
+      "image": "symbol:square.grid.2x2",
+      "imageAlignment": "trailing",
+      "title": "四种方式查看结果",
+      "body": "使用 ⌘1 – ⌘4 切换视图。输入时实时筛选列表，按种类分组，并将剩余结果导出为 CSV 或纯路径列表。",
+      "features": [
+        {
+          "symbol": "list.bullet",
+          "title": "列表与图标",
+          "description": "可排序的列视图，或带大小滑块的缩略图网格。"
+        },
+        {
+          "symbol": "photo.on.rectangle",
+          "title": "画廊",
+          "description": "大型实时快速查看预览——可播放视频，也可滚动查看 PDF。"
+        },
+        {
+          "symbol": "point.topleft.down.to.point.bottomright.curvepath",
+          "title": "树形视图",
+          "description": "按搜索结果实际所在的文件夹层级显示。"
+        }
+      ]
+    },
+    {
+      "layout": "features",
+      "title": "还有更多功能",
+      "subtitle": "完成第一次搜索后，您会经常使用这些功能。",
+      "features": [
+        {
+          "symbol": "text.magnifyingglass",
+          "title": "查看文件匹配原因",
+          "description": "执行内容搜索后，检查器会显示匹配行，并高亮您的搜索词。"
+        },
+        {
+          "symbol": "bookmark",
+          "title": "已存储的搜索",
+          "description": "以名称保存一组位置和选项，使用 ⌥⌘1 – ⌥⌘0 调出，并通过 iCloud 在多台 Mac 间同步。"
+        },
+        {
+          "symbol": "calendar.badge.clock",
+          "title": "日期与大小筛选",
+          "description": "进一步缩小任意搜索范围——也可以不输入文本，直接列出今天修改过的所有内容。"
+        },
+        {
+          "symbol": "menubar.arrow.up.rectangle",
+          "title": "菜单栏模式与全局快捷键",
+          "description": "从任意应用唤出搜索，可选择是否显示 Dock 图标。"
+        },
+        {
+          "symbol": "wand.and.stars",
+          "title": "全面自动化",
+          "description": "支持 AppleScript、快捷指令、Siri、easyfind:// URL Scheme 和服务菜单。"
+        }
+      ]
+    },
+    {
+      "layout": "hero",
+      "image": "symbol:envelope",
+      "title": "保持关注",
+      "subtitle": "新闻、技巧和版本公告——每年仅数次。",
+      "body": "订阅我们的免费新闻邮件，不错过任何更新。我们会先发送确认链接，每期邮件也都会包含退订链接。",
+      "newsletter": "https://api.devontechnologies.com/1/apps/subscribe.php"
+    },
+    {
+      "layout": "hero",
+      "image": "symbol:checkmark.circle",
+      "title": "一切就绪",
+      "body": "以上内容都包含在可搜索的帮助中，并且始终与您正在运行的版本一致。选择“帮助”▸“欢迎使用 EasyFind”即可随时重新打开此窗口。",
+      "continueTitle": "开始搜索",
+      "links": [
+        {
+          "title": "打开设置",
+          "action": "openSettings",
+          "prominent": true
+        },
+        {
+          "title": "键盘快捷键",
+          "help": "shortcuts"
+        }
+      ]
+    }
+  ]
+}

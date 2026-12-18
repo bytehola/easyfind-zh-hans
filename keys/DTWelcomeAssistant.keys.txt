@@ -1,0 +1,60 @@
+%ld will be deleted rather than moved to the Trash. You can install them again from this window at any time.
+Add-Ons
+All
+Back
+Batch Processing
+Cancel
+Close
+Continue
+Get Started
+Install
+Install All
+Install All %@
+Install Extras for %@
+Installed
+Loading…
+Name
+Newest First
+Next
+No articles match your search.
+No extras are available for this application yet.
+No extras match your search.
+No tips or tutorials are available yet.
+Plugins
+Previous
+Read on the Web
+Reinstall
+Remove
+Remove All
+Remove All %@
+Remove the installed extras in this list?
+Reveal in Finder
+Scripts
+Search
+Search Sets
+Search for “%@”
+Select an article to read it here.
+Show this window at startup
+Show this window when %@ opens
+Size
+Skills
+Slide %ld of %ld
+Smart Rules
+Subscribe
+Subscription request sent. Please check your mailbox.
+Templates
+The subscription could not be sent. Please try again later.
+This tutorial could not be loaded.
+Tips
+Tips & Tutorials
+Tutorials
+Update
+Update available
+Version %@
+Videos
+Watch on the Web
+Watch the Video
+What’s New in %@
+Workflows
+in %@
+you@example.com

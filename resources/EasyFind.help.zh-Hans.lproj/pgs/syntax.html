@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+
+<head>
+
+<meta charset="utf-8"/>
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<title>搜索语法</title>
+
+<meta content="搜索语法" name="AppleTitle"/>
+
+<link href="../../Shared/sty/help.css" rel="stylesheet"/>
+
+</head>
+
+<body>
+
+<a id="search-syntax" name="search-syntax"></a>
+
+<h1 id="syntax">搜索语法</h1>
+
+<p>您的文本如何匹配取决于 <em>内容匹配</em>:</p>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>内容匹配</th>
+
+<th>您的文本的含义</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td><em>所有单词</em></td>
+
+<td>每个以空格分隔的单词都必须出现，顺序不限。 <code>report 2024</code> 匹配同时包含“报告”和“2024”的文件。</td>
+
+</tr>
+
+<tr>
+
+<td><em>任意词语</em></td>
+
+<td>必须至少包含其中一个词。 <code>jpg png gif</code> 找到这三者中的任何一个。</td>
+
+</tr>
+
+<tr>
+
+<td><em>短语</em></td>
+
+<td>文本被匹配为一个字面子字符串，包括空格和所有内容。 <code>annual report</code> 仅匹配该确切序列。</td>
+
+</tr>
+
+<tr>
+
+<td><em>通配符</em></td>
+
+<td>Unix 风格的通配符匹配，使用 <code>*</code> （任何字符序列）， <code>?</code> （一个字符）和 <code>[…]</code> 字符类别： <code>[abc]</code> 其中一个 <code>[^abc]</code> 任何，但 <code>[a-z]</code> 一个范围。例如， <code>*.txt</code>, <code>IMG_????.jpg</code>, <code>draft*final</code>, <code>report202[45]</code>.</td>
+
+</tr>
+
+<tr>
+
+<td><em>布尔值+通配符</em></td>
+
+<td>将完整单词术语与以下内容组合： <code>AND</code>, <code>OR</code>, <code>XOR</code> 和 <code>NOT</code> 以及邻近运算符 <code>NEAR</code>, <code>BEFORE</code>, <code>AFTER</code> 和 <code>NEXT</code> （或以下符号），用括号分组，用引号括起短语，并使用 <code>*</code>, <code>?</code> 和 <code>[…]</code> 内部术语。</td>
+
+</tr>
+
+<tr>
+
+<td><em>正则表达式</em></td>
+
+<td>完整的正则表达式，例如“ ”<sup>IMG</sup>_\d{4}.(jpe?g</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+<p><em>布尔值+通配符</em> 运作方式如下：</p>
+
+<ul>
+
+<li><code>AND</code> — <code>invoice AND 2024</code>，或者直接将术语并排写出： <code>invoice 2024</code>，因为邻接表示“与”。此外， <code>invoice &amp; 2024</code>, <code>invoice &amp;&amp; 2024</code>，或 <code>invoice BUT 2024</code>.</li>
+
+<li><code>OR</code> — <code>jpg OR png</code>，或 <code>jpg | png</code> / <code>jpg || png</code>.</li>
+
+<li><code>XOR</code> — 仅有一侧匹配： <code>draft XOR final</code>，或 <code>draft ^ final</code> / <code>draft EOR final</code>.</li>
+
+<li><code>NOT</code> — <code>report NOT draft</code>，或 <code>report -draft</code> / <code>report !draft</code>.</li>
+
+<li><em>邻近度</em> — 匹配紧邻出现的词语。距离以字数计；附加 <code>/n</code> 要设置它，就像在 <code>/2</code>. <code>NEAR</code> 无论哪种方式，匹配项都在范围内（默认为 10）： <code>tax NEAR/3 return</code>. <code>BEFORE</code> 和 <code>AFTER</code> 已下单： <code>from BEFORE to</code>, <code>total AFTER subtotal</code>. <code>NEXT</code> 表示紧邻（默认为 1）： <code>quick NEXT brown</code>与 <code>NOT</code> 要求术语不相近： <code>error NOT NEAR/5 warning</code>。任一侧都可以是一个组： <code>tax NEAR/4 (return OR refund)</code>.</li>
+
+<li><em>拼单中</em> — <code>(jpg OR png) AND 2024</code>.</li>
+
+<li><em>引用短语</em> — <code>"annual report" OR summary</code>，匹配连续的单词序列。</li>
+
+<li><em>术语中的通配符</em> — <code>report* AND *2024*</code>包括 <code>[…]</code> 字符类别： <code>report202[45]</code>.</li>
+
+<li><em>全词匹配</em> — 每个词条都与一个完整的单词匹配，就像经典的 EasyFind 一样。 <code>cat</code> 会找到“cat”这个词，但不会找到“category”，而 <code>cat*</code> 匹配以“cat”开头的单词（cat、category、cathedral）和 <code>*cat*</code> 包含它的单词。其他单词运算符， <em>所有单词</em> 和 <em>任意词语</em>，改为匹配子字符串。</li>
+
+<li><em>无运算符优先级</em> — 运算符从左到右应用，所有运算符优先级相等，与 DEVONthink 及其同类软件相同。 <code>a OR b AND c</code> 指 <code>(a OR b) AND c</code>。当您需要不同的分组时，请使用括号。</li>
+
+</ul>
+
+<p><em>比较</em> 旗帜<em>忽略情形</em>, <em>忽略变音符号</em>) 优化除以下运算符之外的所有运算符的匹配： <em>正则表达式</em>. EasyFind 的布尔、通配符和邻近语法与 DEVONthink、DEVONagent 和 DEVONsphere 相匹配，因此在一个应用中有效的查询在其他应用中也有效。</p>
+
+<blockquote>
+
+<p><strong>这是字面搜索。</strong> EasyFind 会遍历您选择的文件夹并测试每个项目，因此无需索引，也无需等待。其权衡之处在于，对于非常大的树形结构（例如整个磁盘），所需时间会比索引查询更长。缩小位置范围，或为您经常搜索的位置保存一个集合。A <em>内容搜索</em> 读取文本文件内部内容，按 <em>文件内容</em> 类型，除非 <em>全部文件</em> 已启用，并跳过超过大小上限的文件。</p>
+
+</blockquote>
+
+<a id="workingwithresults"></a>
+
+</body>
+
+</html>
+

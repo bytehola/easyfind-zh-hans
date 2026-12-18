@@ -1,0 +1,348 @@
+%1$@ could not create the message: %2$@
+%1$@ is not allowed to control %2$@. Allow it in System Settings ▸ Privacy & Security ▸ Automation.
+%@ cannot add Cc or Bcc recipients this way.
+%@ cannot attach files to a message from another application.
+%@ cannot send a message by itself.
+%@ could not be asked to open the message.
+%@ could not create the message.
+%@ could not send the message.
+%@ did not take every attachment.
+%lu found
+%lu items
+%lu items couldn’t be deleted.
+%lu items couldn’t be locked.
+%lu items couldn’t be moved to the Trash.
+%lu items couldn’t be unlocked.
+%lu items’ creation dates couldn’t be updated.
+%lu items’ modification dates couldn’t be updated.
+%zu pages
+1 page
+<None>
+A folder passed to “In Folders” isn't available as a file URL. Pass folders picked from disk.
+A name can’t contain “/” or “:”.
+About EasyFind
+Actions
+Active Finder Window
+Add
+Add a comment…
+Add tags…
+After Searching
+All Words
+An item named “%@” already exists in this folder.
+Any Date
+Any Size
+Any Word
+As CSV…
+As Text File…
+As in Spotlight. The hot-key, the Dock or the menu bar brings it back.
+Ascending
+Automatically check for updates
+Automatically download and install updates
+Boolean & Wildcards
+Boolean+Wildcards
+Both
+Bring All to Front
+Calculate folder and package sizes
+Calculating…
+Can be slow on large or network folders.
+Cancel
+Case
+Case Sensitive
+Check
+Check Now
+Check for Updates…
+Check for updates:
+Clear
+Clear Recent Searches
+Close
+Collapse
+Columns
+Comment
+Comments
+Comments:
+Contact Us
+Content Match
+Contents
+Copy
+Copy Filename
+Copy Path
+Created After
+Created Before
+Created:
+Creation Date
+Cut
+Daily
+Date & Size
+Date Created
+Date Modified
+Date:
+Delete
+Delete Immediately…
+Delete the selected items immediately?
+Descending
+Diacritics
+Display
+Do Nothing
+EasyFind %@ (build %@)
+EasyFind Help
+EasyFind Results
+EasyFind Website
+EasyFind isn't ready.
+Edit
+Expand
+Export Results
+File
+File Contents
+File names, paths and contents are never sent.
+Files
+Files Only
+Files and Folders
+Filter
+Find…
+Folder
+Folders
+Folders Only
+General
+Get Saved Sets
+Get saved sets
+Get your saved searches to act on with Repeat with Each.
+Group by Kind
+Help
+Hide
+Hide EasyFind
+Hide EasyFind after opening a result
+Hide Inspector
+Hide Others
+Hide Sidebar
+How the text matches: as a phrase, all or any of its words, wildcards, Boolean operators or a regular expression, a phrase by default
+Ignore Diacritics
+Ignore:
+In Folders
+In Saved Locations
+In bytes, e.g. 1000000 is 1 MB. Only one size filter applies; if both are set, Smaller Than wins.
+In the Background
+Include Invisible Items
+Info
+Info:
+Information
+Invisible:
+Items:
+Kind
+Kind:
+Larger Than (bytes)
+Last 30 Days
+Last 7 Days
+Last checked: %@
+Launch EasyFind at login
+Location
+Locations
+Lock
+Locked
+Match Using
+Matching
+Minimize
+Modification Date
+Modified After
+Modified Before
+Modified:
+Monthly
+Move to Trash
+Name
+Named folders from EasyFind's sidebar, picked by name (e.g. by voice) instead of as a file. Combined with any folders in “In Folders”.
+Needs approval in System Settings ▸ General ▸ Login Items
+New Search
+New Tab
+New search from any app:
+No Dock icon; EasyFind waits in the background.
+No Recent Searches
+No Saved Searches
+No Search Window
+No Selection
+No access
+No folder to search in.
+No recent searches
+No saved set with that name.
+No text to search for.
+Not available
+Not while EasyFind runs in the menu bar.
+Not yet checked.
+Nothing to search: provide a search term or a date/size filter, and a folder (or enable a location in EasyFind).
+OK
+Off
+On
+Only
+Only one date filter applies; if several are set, the last one wins.
+Open
+Open ${results}
+Open First Result
+Open Results
+Open With
+Open one or more search results with their default apps.
+Open results with Return
+Operator:
+Optional term, overriding the set's own. Useful since saved sets usually store only locations and options.
+Optionally act on the results (open or reveal the first hit, or reveal all), so a search and its follow-up are one step.
+Optionally act on the results (open or reveal the first hit, or reveal all), so running a saved search and its follow-up are one step.
+Options
+Owner:
+Package Contents
+Paste
+Path
+Permissions
+Permissions:
+Phrase
+Preview
+Privacy
+Quick Look
+Quit EasyFind
+Quit when the last window is closed
+Read & Write
+Read only
+Recent Searches
+Redo
+Regular Expression
+Regular Expressions
+Release Notes
+Remove %lu Locations
+Remove “%@”
+Rename
+Rename them from the File menu, the right-click menu or the inspector.
+Rename…
+Report Bug
+Results
+Return
+Reveal ${results} in the Finder
+Reveal All Results in Finder
+Reveal First Result in Finder
+Reveal Results in Finder
+Reveal one or more search results in the Finder.
+Run Saved Set
+Run a brute-force EasyFind search and return the matching files.
+Run one of your saved searches and return the matching files.
+Run saved set ${set}, then ${thenAction}
+Save
+Save Search As
+Save Search As…
+Save the enabled locations and current options as a named set.
+Saved Searches
+Saved Set
+Scan all files
+Search
+Search All File Types
+Search Files
+Search For
+Search In
+Search Package Contents
+Search Result
+Search Results
+Search for ${term} in ${folders}, then ${thenAction}
+Searches
+Searching… %lu found / %lu scanned
+Select All
+Send anonymized usage data
+Services
+Set Date to Now
+Settings
+Settings…
+Share
+Show
+Show All
+Show Attachments
+Show EasyFind in the menu bar
+Show Inspector
+Show Sidebar
+Show in Finder
+Show only items modified recently
+Showing %lu of %lu
+Size
+Size:
+Slideshow
+Smaller Than (bytes)
+Software Update
+Sort By
+Status: %@
+Tags
+Tags & Comment
+Tags:
+The Finder comment of the file or folder, if it has one
+The Finder tags of the file or folder
+The bug report could not be created
+The bug report is missing attachments
+The file “%@” is not there to attach.
+The folders or volumes to search. Leave empty to search the locations currently enabled in EasyFind's sidebar.
+The full path of the file or folder
+The full path of the location's folder
+The item couldn’t be deleted.
+The item couldn’t be locked.
+The item couldn’t be moved to the Trash.
+The item couldn’t be unlocked.
+The item’s creation date couldn’t be updated.
+The item’s modification date couldn’t be updated.
+The kind the Finder shows, such as PDF document or Folder
+The location's name as the sidebar shows it
+The message could not be created.
+The message is too long to hand to %@.
+The name can’t be empty.
+The name of the file or folder
+The saved search to run, by its name
+The saved set couldn't run because none of its locations are available.
+The search results to open, each in its default app
+The search results to select in the Finder
+The size in bytes, none for a folder or package
+The word, phrase or pattern to find, empty to filter by date or size alone
+There is nobody to send the message to.
+This Year
+This can’t be undone.
+Today
+Uncheck
+Undo
+Unknown
+Unlock
+Unsorted
+Updates
+User Forum
+View
+Weekly
+Welcome to EasyFind
+What’s New in EasyFind
+When the file or folder was created
+When the file or folder was last changed
+When “Contents” is enabled, files with these extensions are searched (one comma-separated group per row; turn a group on with its checkbox). Turn on “Scan all files” in a search to ignore this list.
+Where
+Where:
+Whether a contents search reads every file, not only the types set in Settings, off by default
+Whether a letter with an accent matches the plain letter, off by default
+Whether to match names, contents, Finder tags or Finder comments, names by default
+Whether to return files, folders or both, both by default
+Whether to search hidden files and folders too, off by default
+Whether to search inside packages such as apps, off by default
+Whether upper and lower case must match, off by default
+Wildcards
+Window
+Windows
+Write only
+Zoom
+as Gallery
+as Icons
+as List
+as Tree
+by Comments
+by Date Created
+by Date Modified
+by Info
+by Kind
+by Name
+by Size
+by Where
+days
+hours
+iCloud Sync
+iCloud storage is full, so saved searches aren’t syncing to your other Macs right now. Free up space in iCloud, then relaunch EasyFind.
+larger than
+minutes
+months
+on or after
+on or before
+smaller than
+weeks
+within the last

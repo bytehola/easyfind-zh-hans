@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+
+<head>
+
+<meta charset="utf-8"/>
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<title>处理搜索结果</title>
+
+<meta content="处理搜索结果" name="AppleTitle"/>
+
+<link href="../../Shared/sty/help.css" rel="stylesheet"/>
+
+</head>
+
+<body>
+
+<a id="working-with-results" name="working-with-results"></a>
+
+<h1 id="results">处理搜索结果</h1>
+
+<p>找到结果后，结果会显示在中窗格中。标题下方的状态行显示“<em>已找到 N 个/已扫描 M 个</em>”，同时搜索，Dock 图标会显示带有计数的徽章。</p>
+
+<a id="viewmodes"></a>
+
+<a name="view-modes"></a><h3 id="view-modes">查看模式</h3>
+
+<p>使用工具栏的分段控件切换结果显示方式， <em>查看</em> 菜单，或 ⌘1（<em>图标</em>), ⌘2 (<em>家具列表</em>), ⌘3 (<em>树</em>（全球目标3和4）<em>大厅</em>）。选择、排序、上下文菜单以及所有操作在所有视图中都以相同的方式工作。</p>
+
+<ul>
+
+<li><em>家具列表</em> 是下文所述的可排序多列表格，也是浏览大量结果的最佳选择。</li>
+
+<li><em>图标</em> 是一个缩略图网格，其中包含图像、视频和 PDF 的带边框预览，或文档图标，以及两行文件名。右下角的滑块可调整缩略图的大小，且系统会记住该大小。</li>
+
+<li><em>大厅</em> 是一场大型直播 <em>快速查看</em> 在水平缩略图条上预览所选项目。因为它是真实的 <em>快速查看</em>，您可以获得全分辨率图像、带播放控件的视频、可滚动多页 PDF 和富文本渲染。点击条带缩略图或按 ←/→ 浏览结果。</li>
+
+<li><em>树</em> 将结果嵌套在其文件夹层次结构中，并删除了共享的公共路径，因此您可以查看命中项的位置以及它们在文件夹中的分布情况。展开和折叠文件夹以深入查看；相同的列、排序和操作均适用。</li>
+
+</ul>
+
+<a name="columns"></a><h3 id="columns">列</h3>
+
+<p>右键单击列标题，或使用 <em>视图列</em>，显示或隐藏列： <em>名称</em> 带图标 <em>地點</em> （包含文件夹，相对于搜索的根目录）， <em>修改时间</em>, <em>已创建</em>, <em>规模​​</em>, <em>种类</em>, <em>標籤</em>, <em>信息</em> （图像和视频尺寸、PDF 页面、应用程序版本，在计算时填写），以及 <em>注释</em>。拖动列边缘可调整大小，拖动标题可重新排序；布局会被记住。匹配项在以下位置突出显示： <em>名称</em> 和 <em>注释</em> 列</p>
+
+<a name="sorting"></a><h3 id="sorting">排序</h3>
+
+<p>点击列标题即可按该列排序，再次点击即可反向排序。 <em>查看 ▸ 排序方式</em> 提供相同权益，外加 <em>未分类</em>，即发现顺序，在搜索进行时，新命中结果会追加到最下方。在长时间搜索过程中，这是最平稳的选项。默认排序方式是按 <em>名称</em>.</p>
+
+<a id="filteringresults"></a>
+
+<a name="filtering-results"></a><h3 id="filtering-results">过滤结果</h3>
+
+<p>搜索后， <em>筛选</em> 字段显示在结果窗格的底部，所有视图模式均可使用。在其中输入内容，即可在输入时按名称缩小可见结果的范围。它会立即隐藏不匹配的行，而无需重新运行搜索，并在 <em>名称</em> 列位于 <em>家具列表</em> 和 <em>图标</em>，并显示“<em>显示[Y]的[X]</em>”计数。在其旁边，有一个日期弹出窗口（<em>任何日期</em>, <em>今天</em>, <em>最近 7 天</em>, <em>过去 30 天</em>, <em>今年</em>) 可将显示的结果进一步缩小至该时间窗口内修改的项目，从而回答“最近发生了哪些变化？”，而无需开始新的搜索。清空字段或选择 <em>任何日期</em> 以再次显示所有内容。只有在搜索有结果时，该栏才会显示。它与上方的工具栏搜索字段（用于遍历磁盘）是分开的，新的搜索将清除所有筛选条件。</p>
+
+<a id="groupingbykind"></a>
+
+<a name="grouping-by-kind"></a><h3 id="grouping-by-kind">分组</h3>
+
+<p>打开 <em>查看 ▸ 按种类分组</em> 将结果归入带有标题的 <em>种类</em> “文件夹”、“PDF 文档”和“JPEG 图片”等部分，每个部分都有计数，因此即使结果集很大，也能轻松浏览。它在 <em>家具列表</em>，作为章节标题行，以及 <em>图标</em>，作为带标题的网格区块。排序仍适用于每个组内，并且所选内容会在每次启动时被记住。</p>
+
+<a id="exportingresults"></a>
+
+<a name="exporting-results"></a><h3 id="exporting-results">正在导出结果</h3>
+
+<p><em>导出结果</em> 将当前显示的结果（尊重筛选和排序）写入文件。 <em>为 CSV…</em> 生成一个便于在电子表格中使用的表格，其中包含名称、种类、大小、日期、位置和标签； <em>为文本文件…</em> 每行写入一个完整路径。</p>
+
+<a id="actingonaresult"></a>
+
+<a name="acting-on-a-result"></a><h3 id="acting-on-a-result">根据结果采取行动</h3>
+
+<p>选择一行或多行，然后使用工具栏， <em>文件</em> 和 <em>修改</em> 菜单、右键菜单或以下手势：</p>
+
+<ul>
+
+<li><em>开启</em> （双击或按 ⌘O，或按住 <em>按“回车”打开结果</em>) — 使用默认应用打开； <em>打开方式</em> 选择另一个应用程序，每个应用程序仅列出一次，无论您的 Mac 上有该应用程序的多少个副本。</li>
+
+<li><em>在 Finder 中显示</em> (⌘R) — 在 Finder 窗口中显示文件。</li>
+
+<li><em>快速查看</em> （空格键或 ⌘Y）— 不打开即可预览；↑/↓ 在打开时滚动浏览结果。</li>
+
+<li><em>幻燈片</em> （⌥⌘Y，或在 <em>文件</em> 菜单或右键菜单）— 在全屏模式下逐一选择。</li>
+
+<li><em>复制路径</em> / <em>复制文件名</em> 复制到剪贴板</li>
+
+<li><em>共享</em> — 通过任何已安装的共享目标发送。</li>
+
+<li><em>重命名</em> （回车键，与 Finder 中的用法相同）— 直接编辑名称；按回车键确认，系统会检测冲突和无效名称。</li>
+
+<li><em>锁定/解锁</em> (⌘L) — 切换 Finder <em>已锁定</em> 标记</li>
+
+<li><em>将日期设置为“现在” ▸</em> — 盖章 <em>软件创建的。</em> 或者 <em>修改</em> 至现在。</li>
+
+<li><em>丢进回收站</em>  或  <em>æ°¸ä¹ å é¤</em>，此操作为永久性操作，需要确认。</li>
+
+<li>将行拖到“访达”、“Dock”或其他应用程序，以复制或移动文件。</li>
+
+</ul>
+
+<a id="fromthekeyboard"></a>
+
+<a name="from-the-keyboard"></a><h3 id="from-the-keyboard">键盘</h3>
+
+<p>无需使用鼠标即可执行搜索、从中选择并打开。在搜索字段中输入内容并按“回车”，然后按“Tab”或“↓”进入结果；如果没有选择任何结果，则选择第一个结果。使用箭头键在结果之间移动，空格键可使用……预览 <em>快速查看</em>，⌘O 打开，⌘R 在 Finder 中显示所选内容。在窗口的任何位置按⇧Tab 或⌘F，即可返回搜索字段，其中的文本已被选中，准备好输入下一个搜索词。</p>
+
+<p>中的两项设置 <em>设置： 一般</em> 让它像 Spotlight 一样工作。 <em>按“回车”打开结果</em> 使“回车”打开所选结果，而不是重命名它们。 <em>打开结果后隐藏 EasyFind</em> 一旦结果在 Finder 中打开或显示，就会将 EasyFind 收起。隐藏后，EasyFind 会保留其窗口和结果，因此全局快捷键、Dock 图标或菜单栏会将您带回上次离开的位置。</p>
+
+<a id="servicesthesearchfield"></a>
+
+<a name="services--the-search-field"></a><h3 id="services--the-search-field">服务和搜索栏</h3>
+
+<p>其他应用程序可以通过以下方式将文本或文件夹交给 EasyFind： <em>服务业</em> 菜单： <em>使用 EasyFind 查找</em> 搜索所选文本，并且 <em>使用 EasyFind 搜索文件夹</em> 搜索所选文件夹。工具栏搜索字段仅在按下 Return 键时运行，因此点击搜索结果绝不会重新运行搜索。使用 ✗ 按钮清除搜索内容将清除搜索结果，其小下拉菜单中包含您的 <a href="saved-recent.html#recent-searches">最近的搜索</a>.</p>
+
+<a id="theinfoinspector"></a>
+
+</body>
+
+</html>
+

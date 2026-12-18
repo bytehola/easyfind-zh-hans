@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+
+<head>
+
+<meta charset="utf-8"/>
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<title>限制和故障排除</title>
+
+<meta content="限制和故障排除" name="AppleTitle"/>
+
+<link href="../../Shared/sty/help.css" rel="stylesheet"/>
+
+</head>
+
+<body>
+
+<a id="known-limitations" name="known-limitations"></a>
+
+<h1 id="troubles">限制和故障排除</h1>
+
+<ul>
+
+<li>没有索引意味着线性时间。EasyFind 每次都会遍历您指定的文件夹。这就是关键所在，也是它能找到 Spotlight 遗漏内容的原因，但全盘搜索需要几分钟的时间，而索引搜索则能在几毫秒内给出答案。缩小搜索位置范围，或保存一组您经常搜索的位置。</li>
+
+<li><em>内容搜索</em> 读取文件类型列表。仅显示在 <em>设置 ▸ 文件内容</em> 除非您勾选 <em>全部文件</em>，并且由于大小上限，非常大的文件会被跳过。文本将作为文本进行匹配，因此，对于没有文本层的扫描版 PDF，EasyFind 将找不到任何内容。</li>
+
+<li><em>忽略情形</em> 和 <em>忽略变音符号</em> 不适用于正则表达式。所有其他运算符都遵循这些标志；而正则表达式则带有自己的标志。</li>
+
+<li>大小约束仅返回文件，因为文件夹本身没有大小。</li>
+
+<li>Mac App Store 版本处于沙盒环境中。它仅搜索您明确添加的位置，无法通过任何其他方式指向文件夹。</li>
+
+<li><em>活动 Finder 窗口</em> 需要自动化权限。如果没有此权限，则无法解析该位置；请在以下位置授予此权限： <em>系统设置 ▸ 隐私与安全 ▸ 自动化</em>.</li>
+
+</ul>
+
+<a id="tipstroubleshooting"></a>
+
+<a name="tips--troubleshooting"></a><h2 id="tips--troubleshooting">建议和故障排除</h2>
+
+<ul>
+
+<li>如果在您期望找到结果的位置未找到任何内容，请检查侧边栏中是否勾选了正确的位置，以及您是否未取消勾选子文件夹； <em>内容匹配</em> 符合您的意图，因为 <em>短语</em> 搜索是逐字匹配的，而您想要的是 <em>通配符</em> 或者 <em>布尔</em> 以发现模式；以及 <em>搜索范围</em> 涵盖了正确的字段，因为搜索 <em>名称</em> 不会找到仅存在于文件中的单词。勾选 <em>内容</em> 为此。</li>
+
+<li>如果内容搜索速度缓慢或遗漏了某种文件类型，请记住，内容搜索仅读取 <em>设置 ▸ 文件内容</em> 除非您开启 <em>全部文件</em> 在 <em>选项</em>。由于大小上限，非常大的文件会被跳过。</li>
+
+<li>搜索整个磁盘需要一段时间。这就是非索引、字面搜索的性质，因此请缩小搜索位置范围，或为您经常搜索的位置保存一个集合。仅按名称搜索是最快的。在固态硬盘上，EasyFind 会并行搜索子文件夹，并一次读取多个文件，以实现 <em>内容</em> 搜索，因此两者的运行速度都比旧版本快三倍。</li>
+
+<li>如果 Finder 注释未显示在 <em>注释搜索</em>，请注意，EasyFind 读取注释的方式与 Finder 相同，因此即使在未索引的卷上也能找到 Finder 设置的注释。如果您刚刚设置了注释，请稍等片刻，让 Finder 将其存储。</li>
+
+<li>如果<em>活动 Finder 窗口</em>”搜索了错误的文件夹，请记住，当 EasyFind 移至前台时，它会解析为 Finder 的前置窗口。点击您所指的 Finder 窗口，然后切换回 EasyFind。</li>
+
+<li>如果全局快捷键没有反应，请开启 <em>从任何应用进行新搜索</em> 与蓝色 <em>设置： 一般</em>，勾选旁边的快捷键，并确保没有其他应用使用了相同的组合。</li>
+
+<li>如果 EasyFind 从 Dock 中消失，则您处于菜单栏（代理）模式。在菜单栏中查找放大镜，或在以下位置关闭该模式： <em>设置</em> 以恢复 Dock 图标。</li>
+
+<li>如果 App Store 版本看不到某个文件夹，请记住，沙盒版仅搜索您已授予权限的位置。将文件夹拖入 <em>位置</em> 侧边栏，或使用以下方式添加： <em>+</em>，以允许此操作。</li>
+
+</ul>
+
+<a id="helpcontact"></a>
+
+</body>
+
+</html>
+

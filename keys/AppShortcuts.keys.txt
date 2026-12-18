@@ -1,0 +1,9 @@
+Find files with ${applicationName}
+Open ${set} in ${applicationName}
+Open the ${set} set in ${applicationName}
+Run ${applicationName} saved set ${set}
+Run a ${applicationName} saved set
+Run the ${set} set with ${applicationName}
+Search ${applicationName}
+Search files with ${applicationName}
+Search for files with ${applicationName}

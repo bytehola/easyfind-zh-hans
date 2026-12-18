@@ -1,0 +1,9 @@
+使用 ${applicationName} 查找文件
+在 ${applicationName} 中打开 ${set}
+在 ${applicationName} 中打开已存储搜索 ${set}
+运行 ${applicationName} 的已存储搜索 ${set}
+运行 ${applicationName} 的已存储搜索
+使用 ${applicationName} 运行 ${set} 搜索
+搜索 ${applicationName}
+使用 ${applicationName} 搜索文件
+使用 ${applicationName} 查找文件

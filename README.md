@@ -1,0 +1,96 @@
+# EasyFind 6.0 简体中文补丁
+
+面向 [EasyFind](https://www.devontechnologies.com/apps/easyfind) 6.0（Build 1034）的社区汉化补丁。
+
+本仓库**不包含 EasyFind 原版二进制或重打包应用**。Release 提供可应用到本地正版 EasyFind 的本地化资源补丁，安装脚本会备份原应用并重新签名。
+
+![通用设置](evidence/final-settings-general.png)
+
+## 汉化范围
+
+- 主窗口、工具栏、搜索选项和结果视图
+- 应用菜单、右键菜单和 Finder 服务名称
+- 通用、文件内容、更新三个设置页
+- ShortcutRecorder 快捷键录制提示
+- Sparkle 更新提示、权限提示和进度窗口
+- 欢迎助理 6 张幻灯片
+- “EasyFind 新功能”窗口
+- AppleScript 操作说明与快捷指令动作名称
+- 帮助书 18 个中文页面
+
+共包含 510 条字符串映射和 18 个帮助页面。
+
+## 安装补丁
+
+从 GitHub Releases 下载 `EasyFind-6.0-zh-Hans-Patch.zip`，解压后执行：
+
+```bash
+cd EasyFind-6.0-zh-Hans-Patch
+chmod +x apply.sh uninstall.sh
+./apply.sh /Applications/EasyFind.app
+```
+
+应用目录不可写时，脚本会自动请求 `sudo`。安装前会将原应用备份到：
+
+```text
+~/Library/Application Support/EasyFind-zh-Hans/Backups/
+```
+
+卸载并恢复原版：
+
+```bash
+./uninstall.sh /Applications/EasyFind.app
+```
+
+## 系统要求
+
+- macOS 15 或更高版本
+- EasyFind 6.0（Build 1034），官网/Developer ID 版本
+- Apple 命令行工具中的 `codesign`、`plutil`、`ditto`
+
+## 已知限制
+
+- 原包的团队标识、应用标识与 iCloud Key-Value 权限无法与 ad-hoc 签名共存，因此已存储搜索的 iCloud 同步可能不可用。
+- 主窗口加号按钮的辅助功能标签可能仍为 `Add`，正常视觉界面不显示该词。
+- Apple Help 的压缩搜索索引沿用原英文索引；帮助正文为中文，但中文关键词搜索命中率可能有限。
+- 帮助正文为机器辅助初译并经过术语统一与抽查，技术细节如遇歧义应以原版英文帮助为准。
+- EasyFind 升级后需要重新运行补丁。
+
+## 从源码构建
+
+需要用户自行提供合法获取的 EasyFind 6.0：
+
+```bash
+uv venv --python 3.13 .venv
+./scripts/build_localized_app.sh /Applications/EasyFind.app
+./scripts/build_patch_release.sh
+```
+
+仅校验翻译资源：
+
+```bash
+uv run --python 3.13 scripts/validate_translations.py
+```
+
+生成帮助书时可选安装 HTML 依赖：
+
+```bash
+uv pip install --python .venv/bin/python -r requirements-dev.txt
+```
+
+## 项目结构
+
+```text
+keys/          从 EasyFind 提取的本地化键
+translations/ 中文值、欢迎页 JSON、Sparkle 翻译和补丁 entitlements
+resources/    预生成的简体中文帮助书
+scripts/      构建、校验和 Release 打包脚本
+patch/        Release 中 apply.sh / uninstall.sh 的源文件
+evidence/     不含个人数据的界面截图
+```
+
+## 版权与免责声明
+
+EasyFind、DEVONtechnologies 及相关名称、图标和原应用代码归其权利人所有。本仓库与 DEVONtechnologies 无隶属或背书关系，仅提供互操作性本地化资源。使用者必须自行合法获取 EasyFind，并遵守其许可协议。
+
+项目原创脚本采用 MIT License；翻译文本在可主张权利的范围内按同一许可证提供。
