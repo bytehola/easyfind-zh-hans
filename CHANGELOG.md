@@ -1,5 +1,11 @@
 # Changelog
 
+## v6.0-zh-Hans.2 - 2026-12-19
+
+- Added an authorized direct-install release containing the localized app.
+- Kept the patch-only release for users who prefer applying changes to their
+  existing EasyFind installation.
+
 ## v6.0-zh-Hans.1 - 2026-12-19
 
 - First public release for EasyFind 6.0 (Build 1034).

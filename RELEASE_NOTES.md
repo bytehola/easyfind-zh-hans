@@ -1,6 +1,6 @@
-# EasyFind 6.0 简体中文补丁 v1
+# EasyFind 6.0 简体中文版 v2
 
-首个公开版本，适用于 EasyFind 6.0（Build 1034）官网/Developer ID 版本。
+适用于 EasyFind 6.0（Build 1034）官网/Developer ID 版本。本版本同时提供已授权的直装版和轻量补丁版。
 
 ## 内容
 
@@ -10,8 +10,13 @@
 - AppleScript 操作名称与快捷指令说明
 - 18 页中文帮助书
 - 可回滚的 `apply.sh` / `uninstall.sh`
+- 已授权直装应用 `EasyFind-6.0-zh-Hans-Direct.zip`
 
-## 安装
+## 直装版
+
+下载 `EasyFind-6.0-zh-Hans-Direct.zip`，解压后直接打开应用。
+
+## 补丁版
 
 ```bash
 unzip EasyFind-6.0-zh-Hans-Patch.zip
@@ -30,6 +35,6 @@ shasum -a 256 -c SHA256SUMS.txt
 
 ## 注意
 
-- 本 Release 不包含 EasyFind 原版二进制，仅提供本地化资源补丁。
+- 直装版包含修改后的 EasyFind 应用；补丁版仅包含本地化资源。
 - ad-hoc 签名会导致 iCloud 同步等受限能力不可用。
 - 帮助正文为机器辅助初译并完成术语统一，技术细节以原版英文帮助为准。

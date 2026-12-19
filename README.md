@@ -1,8 +1,11 @@
-# EasyFind 6.0 简体中文补丁
+# EasyFind 6.0 简体中文版
 
 面向 [EasyFind](https://www.devontechnologies.com/apps/easyfind) 6.0（Build 1034）的社区汉化补丁。
 
-本仓库**不包含 EasyFind 原版二进制或重打包应用**。Release 提供可应用到本地正版 EasyFind 的本地化资源补丁，安装脚本会备份原应用并重新签名。
+Release 同时提供两种形式：
+
+- **直装版**：包含已授权的 EasyFind 6.0 汉化应用，解压后可直接运行。
+- **补丁版**：仅包含本地化资源，可应用到本地正版 EasyFind，并支持备份和回滚。
 
 ![通用设置](evidence/final-settings-general.png)
 
@@ -20,7 +23,11 @@
 
 共包含 510 条字符串映射和 18 个帮助页面。
 
-## 安装补丁
+## 安装直装版
+
+从 GitHub Releases 下载 `EasyFind-6.0-zh-Hans-Direct.zip`，解压后打开其中应用。首次运行如被 Gatekeeper 拦截，请在 Finder 中右键应用并选择“打开”。
+
+## 安装补丁版
 
 从 GitHub Releases 下载 `EasyFind-6.0-zh-Hans-Patch.zip`，解压后执行：
 
@@ -64,6 +71,7 @@ chmod +x apply.sh uninstall.sh
 uv venv --python 3.13 .venv
 ./scripts/build_localized_app.sh /Applications/EasyFind.app
 ./scripts/build_patch_release.sh
+./scripts/build_direct_release.sh
 ```
 
 仅校验翻译资源：
@@ -91,6 +99,6 @@ evidence/     不含个人数据的界面截图
 
 ## 版权与免责声明
 
-EasyFind、DEVONtechnologies 及相关名称、图标和原应用代码归其权利人所有。本仓库与 DEVONtechnologies 无隶属或背书关系，仅提供互操作性本地化资源。使用者必须自行合法获取 EasyFind，并遵守其许可协议。
+EasyFind、DEVONtechnologies 及相关名称、图标和原应用代码归其权利人所有。本仓库与 DEVONtechnologies 无隶属或背书关系。直装版由项目维护者声明已获发布授权；补丁版用户必须自行合法获取 EasyFind，并遵守其许可协议。如权利人认为发布内容需要调整，请联系仓库维护者处理。
 
 项目原创脚本采用 MIT License；翻译文本在可主张权利的范围内按同一许可证提供。
