@@ -14,3 +14,10 @@ jobs:
           python-version: '3.13'
       - name: Validate translation resources
         run: python scripts/validate_translations.py
+      - name: Check Python helper syntax
+        run: python -m py_compile scripts/*.py tools/*.py
+      - name: Check shell script syntax
+        run: |
+          for script in scripts/*.sh patch/*.sh; do
+            bash -n "$script"
+          done

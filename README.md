@@ -5,6 +5,7 @@
 Release 同时提供两种形式：
 
 - **直装版**：包含已授权的 EasyFind 6.0 汉化应用，解压后可直接运行。
+- **Context640 直装版**：在直装版基础上扩大“内容匹配”摘录范围。
 - **补丁版**：仅包含本地化资源，可应用到本地正版 EasyFind，并支持备份和回滚。
 
 ![通用设置](evidence/final-settings-general.png)
@@ -26,6 +27,8 @@ Release 同时提供两种形式：
 ## 安装直装版
 
 从 GitHub Releases 下载 `EasyFind-6.0-zh-Hans-Direct.zip`，解压后打开其中应用。首次运行如被 Gatekeeper 拦截，请在 Finder 中右键应用并选择“打开”。
+
+如果希望检查器中的“内容匹配”显示更多文字，请下载 `EasyFind-6.0-zh-Hans-Context640.zip`。该版本将单条摘录上限从 160 字符扩大到 640 字符，并将匹配前上下文从 36 字符扩大到 128 字符。换行仍按原版设计折叠为空格，匹配高亮逻辑保持不变。
 
 ## 安装补丁版
 
@@ -72,6 +75,7 @@ uv venv --python 3.13 .venv
 ./scripts/build_localized_app.sh /Applications/EasyFind.app
 ./scripts/build_patch_release.sh
 ./scripts/build_direct_release.sh
+./scripts/build_context_release.sh
 ```
 
 仅校验翻译资源：
@@ -93,6 +97,7 @@ keys/          从 EasyFind 提取的本地化键
 translations/ 中文值、欢迎页 JSON、Sparkle 翻译和补丁 entitlements
 resources/    预生成的简体中文帮助书
 scripts/      构建、校验和 Release 打包脚本
+tools/        帮助书翻译与内容摘录扩展工具
 patch/        Release 中 apply.sh / uninstall.sh 的源文件
 evidence/     不含个人数据的界面截图
 ```

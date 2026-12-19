@@ -1,5 +1,12 @@
 # Changelog
 
+## v6.0-zh-Hans.3 - 2026-12-20
+
+- Added an optional Context640 direct-install variant.
+- Expanded the inspector's Content Match excerpt from 160 to 640 characters and
+  increased leading context from 36 to 128 characters.
+- Verified that the highlighted match range remains valid in the expanded text.
+
 ## v6.0-zh-Hans.2 - 2026-12-19
 
 - Added an authorized direct-install release containing the localized app.
